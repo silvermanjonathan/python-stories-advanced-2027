@@ -8,7 +8,7 @@ time. Every step fixes a problem and leads to the next one. Mini lessons follow 
 https://silvermanjonathan.github.io/python-stories-advanced-2027/advanced_stories_hub.html
 
 There is no `index.html`, so the bare site address shows nothing. Use the link above.
-Do Objects before Motion. Puzzles can go at any time. Pinball with objects is still being made, so its place in Motion says Coming soon.
+Do Objects before Motion. Puzzles can go at any time.
 
 ## What is here
 
