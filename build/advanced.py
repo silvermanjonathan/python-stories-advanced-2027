@@ -1,10 +1,23 @@
 """The advanced course: three paths. Every word on its pages is here."""
 import beginner
 PIN = next(s for s in beginner.GROUPS[0]["stories"] if s["id"] == "pinball")
+CODE = next(s for s in beginner.GROUPS[0]["stories"] if s["id"] == "cipher")
+LIMITS = dict(
+    say=["At the end of the story, the thief is stuck. That is true for a thief who tries 25 slides. But a computer can try every keyword.",
+         "The keyword has three letters, and each one can be any of 26. So there are 26 * 26 * 26 keywords, which is 17,576. This program is the thief. It guesses that the message has the word <code>meet</code> in it, tries every keyword, and prints the ones that work."],
+    program="crack",
+    ask="How many keywords will the program print, and how long will it take?",
+    questions=[
+        ("Is a longer keyword safer?", "Yes. Each letter you add makes 26 times as many keywords. With 10 letters there are more than 141 trillion. A computer that tries 100,000 keywords in a second would need about 45 years."),
+        ("Is a word such as <code>basketball</code> a good keyword?", "No. It has 10 letters, but the thief can start with a list of all the words in a dictionary, and that is a short list for a computer. The Lock survey story shows the same thing about birthdays. A keyword made by chance is better."),
+        ("What does the coded message show, even if nobody finds the keyword?", "It shows how long each word is, because the spaces are not coded. A thief can see that the message is a word of 4 letters, a word of 2, and a word of 4."),
+        ("Would you use this code for a real secret?", "No. It is a good way to learn how codes work, but people found ways to break it more than 150 years ago. Web pages and banks use codes that experts have tried to break for years, and their keys are so long that no computer can try them all."),
+    ])
 COURSE = dict(
     hub="advanced_stories_hub", level="Advanced", title="Python stories: advanced",
     sub="Three paths: objects, motion and puzzles. Each story builds one program, fixes one problem and runs into the next.",
     need="Students should know loops, lists, functions and dictionaries, which the beginner stories teach. Do Objects before Motion, because Motion uses classes. Puzzles can go at any time.",
+    own="Any time after Pinball with objects, each student plans a program of their own, builds it with classes, and tests it with a partner.",
     repo="python-stories-advanced-2027",
 )
 GROUPS = [
@@ -40,11 +53,7 @@ GROUPS = [
              before="Show that <code>x += 1</code> means the same as <code>x = x + 1</code>. This story also uses <code>True</code> and <code>False</code> where the earlier stories use 1 and 0."),
     ]),
     dict(key="puzzles", name="Puzzles", why="These print text or draw a still picture. They need only the beginner ideas, so they can go at any time.", stories=[
-        dict(id="cipher", page="secret_code", name="Secret code", title="A secret code, out of one slide", mins=13, questions=10, lessons=5,
-             story="Sliding each letter along the alphabet hides a message, until the slide runs off the end.",
-             ideas=["<code>find</code> gives the place of a letter in the alphabet, counting from 0.", "<code>% 26</code> brings a place past the end back to the start.", "One function can code and decode if you tell it which direction to go."],
-             before="", run="The coded message prints first, and then the message decoded again.",
-             tries=[('KEYWORD = "fox"', 'KEYWORD = "tiger"', "The coded line changes, and the decoded line stays the same."), ('coded = shift("meet at noon", 1)', 'coded = shift("bring the map", 1)', "It codes and decodes your new message.")]),
+        dict(CODE, before="This is the same story as step 11 of the beginner course. Students who have done it can go to the part below about how safe the code is.", limits=LIMITS),
         dict(id="rules", page="who_beats_whom", name="Who beats whom", title="Who beats whom, out of one subtraction", mins=13, questions=10, lessons=5,
              story="A game with five moves needs a lot of rules. One subtraction can replace them all, and the program checks that it is right.",
              ideas=["The order of <code>if</code> and <code>elif</code> matters.", "A dictionary can hold a list under each key.", "A program can check every pair to look for mistakes in its own rules."],
@@ -64,5 +73,14 @@ GROUPS = [
              ideas=["Parameters let one function draw a branch of any size, anywhere.", "A function can call itself. This is called recursion.", "A function that calls itself needs a rule that makes it stop."],
              before="", run="The whole tree appears at once. Close the window to stop the program.",
              tries=[("branches(320, 300, 150, 90, 7)", "branches(320, 300, 150, 90, 3)", "The tree has only three levels of branches."), ("rise * 0.7, depth - 1)\n        branches(x + spread", "rise * 0.9, depth - 1)\n        branches(x + spread", "The left branches are taller than the right ones, so the tree leans.")]),
+        dict(id="tries", page="lock_survey", name="Lock survey", title="A histogram, out of one open lock", mins=14, questions=9, lessons=5,
+             story="One lock took 34 tries. Is that a lot? The program opens 2,000 locks, charts the results, and finds out that birthdays make weak codes.",
+             ideas=["One result cannot tell you what is normal. Many results can.", "A histogram shows how often each number came up.", "A model has an assumption, which is something you take as true without checking. Change it, and the results can change.", "A function can be sent to another function, and run there."],
+             before="Do Lock first, because this story uses its program to open every lock.",
+             run="The two averages print in the terminal, and then the two histograms open. The top one is for codes made by chance, and the bottom one is for birthdays. The averages change a little on every run.",
+             tries=[("LOCKS = 2000", "LOCKS = 200", "The hills are much lower and full of holes. The averages change more from one run to the next."), ("year = random.randint(2012, 2017)", "year = random.randint(1990, 1999)", "The birthday hill moves to the right. Each of these years has at least two 9s in it, and a 9 takes the most tries.")],
+             discuss=[("The program says that a random code takes about 38 tries. Does every random code take longer than every birthday?", "No. The two hills cover some of the same numbers, so some random codes open faster than some birthdays. The averages tell you about the whole group, not about one lock."),
+                      ("What did the program take as true about birthdays?", "That every month is as likely as any other, that no birthday comes after the 28th, and that everyone was born from 2012 to 2017. Real birthdays are not like that, so real results could be a little different."),
+                      ("How could you find out which codes people really pick, and what would be wrong with asking them?", "You could ask people, but you should not collect real codes, because a list of codes is dangerous if someone steals it. You could ask instead whether their code is a birthday, a pattern or chance.")]),
     ]),
 ]
