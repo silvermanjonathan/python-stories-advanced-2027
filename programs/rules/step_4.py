@@ -1,11 +1,17 @@
-MOVES = ["rock", "paper", "scissors", "spock", "lizard"]
+MOVES = ["rock", "paper", "scissors", "lizard", "spock"]
+BEATS = {
+    "rock": ["scissors", "lizard"],
+    "paper": ["rock", "spock"],
+    "scissors": ["paper", "lizard"],
+    "lizard": ["paper", "spock"],
+    "spock": ["rock", "scisors"],
+}
 
 
 def winner(move1, move2):
-    steps = (MOVES.index(move1) - MOVES.index(move2)) % 5
-    if steps == 0:
+    if move1 == move2:
         return "tie"
-    elif steps == 1 or steps == 3:
+    elif move2 in BEATS[move1]:
         return "player 1"
     else:
         return "player 2"

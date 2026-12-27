@@ -1,7 +1,7 @@
 # python-stories-advanced-2027
 
 Three paths of Python stories for students who know loops, lists, functions and dictionaries: Objects, Motion and Puzzles. Each story builds one program a step at a
-time. Every step fixes a problem and leads to the next one. Mini lessons follow every story except Pet.
+time. Every step fixes a problem and leads to the next one. Mini lessons follow seven of the twelve stories.
 
 ## The website
 
@@ -16,8 +16,8 @@ Do Objects before Motion. Puzzles can go at any time.
 |---|---|
 | `advanced_stories_hub.html` | Course home. |
 | `objects_*.html`, `motion_*.html`, `puzzles_*.html` | One page for each story: what to teach first, the story, the new ideas, the program, and changes to try. |
-| `stories/` | The stories that stop at each question and wait for an answer. |
-| `videos/` | The same stories as videos. Pet has a voice that reads the words, and the others are silent. The four from student projects are videos only, with no program to download. |
+| `stories/` | The stories that stop at each question and wait for an answer, with the mini lessons after them. They have no sound. |
+| `videos/` | The same stories as videos, with a voice that reads the words. They do not have the mini lessons. |
 | `programs/` | Each finished program, and the program after each step. |
 | `build/` | What writes the pages. |
 
