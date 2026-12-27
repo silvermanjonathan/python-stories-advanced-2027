@@ -8,14 +8,14 @@
 #   TAKE OUT: delete the lines.
 # Run the program after every step. The times show where each step is in the video.
 #
-# START   0:00 to 0:30  Give the ball two speeds and let it fly.
-# STEP 1  0:43 to 0:45  Pull the ball down with gravity.
-# STEP 2  1:35 to 1:41  Bring the ball back when it is gone.
-# STEP 3  1:59 to 3:19  Aim with the mouse and throw with a click.
-# STEP 4  3:37 to 4:11  Add a hoop and count the baskets.
-# STEP 5  4:32 to 5:12  Count each basket only one time.
-# STEP 6  6:00 to 6:02  Count a basket only when the ball is on its way down.
-# STEP 7  6:21 to 6:35  Move the hoop after every basket.
+# START   0:00 to 0:32  Give the ball two speeds and let it fly.
+# STEP 1  0:49 to 0:51  Pull the ball down with gravity.
+# STEP 2  1:41 to 1:47  Bring the ball back when it is gone.
+# STEP 3  2:09 to 3:41  Aim with the mouse and throw with a click.
+# STEP 4  3:59 to 4:41  Add a hoop and count the baskets.
+# STEP 5  5:01 to 5:47  Count each basket only one time.
+# STEP 6  6:38 to 6:40  Count a basket only when the ball is on its way down.
+# STEP 7  7:00 to 7:19  Move the hoop after every basket.
 
 # STEP 7: PUT IN this line.
 # import random

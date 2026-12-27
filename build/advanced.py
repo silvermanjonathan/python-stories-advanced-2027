@@ -50,7 +50,7 @@ GROUPS = [
              before="This story starts from the finished program of the last one, so play Pinball first.",
              run="Hold the left or right arrow key as a ball lands to flip it up. You start with three balls and get one more for every 100 points. The score prints in the terminal.",
              tries=[("bumper.flash = 12", "bumper.flash = 60", "A bumper stays yellow for about one second after a hit."), ("balls = [Ball(), Ball(), Ball()]", "balls = [Ball(), Ball(), Ball(), Ball(), Ball(), Ball()]", "The game starts with six balls.")]),
-        dict(id="basketball", page="basketball", name="Basketball", title="A basketball game, out of one orange ball", mins=7, questions=4, lessons=0,
+        dict(id="basketball", page="basketball", name="Basketball", title="A basketball game, out of one orange ball", mins=8, questions=4, lessons=0,
              story="An orange ball gets gravity, and the mouse aims it. Then there is a hoop, and the program learns to count each basket once.",
              ideas=["The distance from the ball to the mouse can set the speed of the shot.", "<code>collidepoint</code> tells whether a point is inside a rectangle.", "A flag makes each basket count only once.", "A speed below 0 means that the ball is going up, so the program can tell which way the ball is moving."],
              before="A mouse click is an event, the same as a key press. <code>event.pos</code> holds the <code>x</code> and the <code>y</code> of the click.",
