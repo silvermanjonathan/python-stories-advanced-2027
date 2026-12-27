@@ -69,7 +69,7 @@ GROUPS = [
              ideas=["A slice such as <code>guess[:spot]</code> is a part of a string.", "The program keeps a guess only when it scores better.", "A clue after each try saves a huge number of tries."],
              before="", run="The best guess prints as each digit is found.",
              tries=[('SECRET = "4703916"', 'SECRET = "9999999"', "It needs more tries, because it reaches 9 last at every spot."), ('SECRET = "4703916"', 'SECRET = "1111111"', "It needs very few tries, because 1 is the first digit it tries.")]),
-        dict(id="battleship", page="battleship_hunter", name="Battleship hunter", title="A computer that plays Battleship, out of random shots", mins=7, questions=4, lessons=0,
+        dict(id="battleship", page="battleship_hunter", name="Battleship hunter", title="A computer that plays Battleship, out of random shots", mins=8, questions=4, lessons=0,
              story="A computer that shoots at random wastes shots. So it keeps a list of its shots, and after a hit it tries the squares next to it.",
              ideas=["A list can store every square that has been fired at.", "<code>in</code> and <code>not in</code> check whether a square is in a list.", "After a hit, the program puts the four squares around it in a list, and <code>pop</code> takes out one square to try next."],
              before="Show a pair in round brackets, such as <code>(0, 3)</code>. It holds a row and a column together.",

@@ -8,13 +8,13 @@
 #   TAKE OUT: delete the lines.
 # Run the program after every step. The times show where each step is in the video.
 #
-# START   0:00 to 0:59  Draw the sea and a ship, and fire at random squares.
-# STEP 1  1:20 to 2:10  Keep every shot in a list. Red is a hit and white is a miss.
-# STEP 2  3:02 to 3:07  If the square has been fired at before, pick another one. Close the window within 20 seconds, because the program freezes when no squares are left.
-# STEP 3  3:31 to 3:52  Count the hits, and stop when the whole ship is hit.
-# STEP 4  4:21 to 5:12  After a hit, try the four squares around it.
-# STEP 5  5:59 to 6:06  Keep only the squares that are worth a shot.
-# STEP 6  6:27 to 6:47  When the ship is sunk, put a new one in a random place.
+# START   0:00 to 1:13  Draw the sea and a ship, and fire at random squares.
+# STEP 1  1:34 to 2:28  Keep every shot in a list. Red is a hit and white is a miss.
+# STEP 2  3:20 to 3:26  If the square has been fired at before, pick another one. Close the window within 20 seconds, because the program freezes when no squares are left.
+# STEP 3  3:49 to 4:11  Count the hits, and stop when the whole ship is hit.
+# STEP 4  4:39 to 5:41  After a hit, try the four squares around it.
+# STEP 5  6:28 to 6:35  Keep only the squares that are worth a shot.
+# STEP 6  6:56 to 7:18  When the ship is sunk, put a new one in a random place.
 
 import random
 
