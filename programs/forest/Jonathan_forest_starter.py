@@ -8,14 +8,14 @@
 #   TAKE OUT: delete the lines.
 # Run the program after every step. The times show where each step is in the video.
 #
-# START   0:00 to 0:52  Draw a tree that grows on every frame.
-# STEP 1  1:38 to 1:44  Stop the tree at one height.
-# STEP 2  2:02 to 2:26  Make some wind.
-# STEP 3  2:50 to 4:18  Write one plan for a tree, and build 40 trees from it.
-# STEP 4  4:41 to 4:48  Give each tree its own height, and let the wind get to it at its own time.
-# STEP 5  5:14 to 5:42  Make the trees far away shorter and paler.
-# STEP 6  6:38 to 6:42  Build the trees in order, from the back to the front.
-# STEP 7  7:06 to 7:52  Let an old tree fall and a new one grow.
+# START   0:00 to 0:55  Draw a tree that grows on every frame.
+# STEP 1  1:42 to 1:47  Stop the tree at one height.
+# STEP 2  2:05 to 2:38  Make some wind.
+# STEP 3  3:01 to 4:32  Write one plan for a tree, and build 40 trees from it.
+# STEP 4  4:56 to 5:03  Give each tree its own height, and let the wind get to it at its own time.
+# STEP 5  5:29 to 5:58  Make the trees far away shorter and paler.
+# STEP 6  6:54 to 6:59  Build the trees in order, from the back to the front.
+# STEP 7  7:22 to 8:14  Let an old tree disappear and a new one grow in another place.
 
 # STEP 2: PUT IN this line.
 # import ____

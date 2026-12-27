@@ -24,12 +24,12 @@ COURSE = dict(
 GROUPS = [
     dict(key="objects", name="Objects", why="Start here. These stories teach classes, and they explain the dot in names like <code>player.x</code>.", stories=[
         dict(PET, before="This is the same story as step 12 of the beginner course. It is review for students who took that course, and a short first look at classes for everyone else."),
-        dict(id="forest", page="forest", name="Forest", title="A forest in the wind, out of two green triangles", mins=8, questions=4, lessons=0,
-             story="Two green triangles become a tree that grows and leans in the wind. One class builds 40 trees, and old trees fall while new ones grow.",
+        dict(id="forest", page="forest", name="Forest", title="A forest in the wind, out of two green triangles", mins=9, questions=4, lessons=0,
+             story="Two green triangles become a tree that grows and leans in the wind. One class builds 40 trees, and old trees disappear while new ones grow.",
              ideas=["A list can hold objects.", "One loop can call the same method on every object in the list.", "Each tree keeps its own place, height and color.", "Shapes drawn later cover the ones drawn earlier, so the far trees go first in the list."],
              before="The wind uses <code>math.sin</code>. Its answer goes up to 1, down to -1 and back up again as its number grows. That is all students need to know about it here.",
              run="The trees grow and move in the wind. Close the window to stop the program.",
-             tries=[("for y in range(200, 396, 5):", "for y in range(200, 396, 2):", "The forest has 98 trees instead of 40."), ("if random.randint(1, 40) == 1:", "if random.randint(1, 4) == 1:", "Old trees fall about ten times as often, so there are many small new trees.")]),
+             tries=[("for y in range(200, 396, 5):", "for y in range(200, 396, 2):", "The forest has 98 trees instead of 40."), ("if random.randint(1, 40) == 1:", "if random.randint(1, 4) == 1:", "Old trees disappear about ten times as often, so there are many small new trees.")]),
         dict(id="sparks", page="fountain", name="Fountain", title="A fountain, out of one falling dot", mins=8, questions=4, lessons=5, lesson_mins=7,
              story="The program keeps its sparks in many lists. It takes a spark out of some lists but not the list of colors, so the fountain flickers. A class keeps everything about one spark together.",
              ideas=["When one spark is spread over many lists, it is easy to change one list and forget another.", "An object keeps all the values of one spark together.", "Objects can be added and removed while the program runs."],

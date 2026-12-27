@@ -96,7 +96,7 @@ STEPS = {
         ("Give each tree its own height, and let the wind get to it at its own time.", ["self.tallest = random.«randint»(60, 180)", "math.sin(wind + «x» / 80)"]),
         ("Make the trees far away shorter and paler.", ["fade = (400 - «y») // 3", "(20 + «fade», 80 + «fade», 60 + «fade»)", "screen, self.«color», ["]),
         ("Build the trees in order, from the back to the front.", ["for y in range(«200», «396», 5):"]),
-        ("Let an old tree fall and a new one grow.", ["== «1»:", "old = random.«choice»(trees)", "old.height = «0»"]),
+        ("Let an old tree disappear and a new one grow in another place.", ["== «1»:", "old = random.«choice»(trees)", "old.height = «0»"]),
     ],
     "sparks": [
         ("Throw one dot up and pull it back down.", ["dy = «-9»", "dy = dy + «GRAVITY»", "x = x + «dx»", "y = y + «dy»"]),
@@ -211,7 +211,7 @@ TIMES = {
     "basketball": "0:00 to 0:30, 0:43 to 0:45, 1:35 to 1:41, 1:59 to 3:19, 3:37 to 4:11, 4:32 to 5:12, 6:00 to 6:02, 6:21 to 6:35",
     "battleship": "0:00 to 1:13, 1:34 to 2:28, 3:20 to 3:26, 3:49 to 4:11, 4:39 to 5:41, 6:28 to 6:35, 6:56 to 7:18",
     "cipher": "0:00 to 0:38, 0:50 to 0:51, 1:39 to 1:41, 1:57 to 1:59, 2:52 to 3:06, 3:35 to 4:30, 5:29 to 5:32, 6:00 to 7:20",
-    "forest": "0:00 to 0:52, 1:38 to 1:44, 2:02 to 2:26, 2:50 to 4:18, 4:41 to 4:48, 5:14 to 5:42, 6:38 to 6:42, 7:06 to 7:52",
+    "forest": "0:00 to 0:55, 1:42 to 1:47, 2:05 to 2:38, 3:01 to 4:32, 4:56 to 5:03, 5:29 to 5:58, 6:54 to 6:59, 7:22 to 8:14",
     "lock": "0:00 to 1:02, 1:30 to 2:25, 2:46 to 4:18, 4:40 to 5:26, 5:56 to 7:15",
     "multiball": "0:00 to 0:00, 0:29 to 1:22, 2:21 to 3:31, 4:08 to 6:08, 6:34 to 6:54, 7:20 to 7:53, 8:26 to 9:18, 9:46 to 10:30",
     "platform": "0:00 to 0:52, 1:05 to 1:44, 2:02 to 2:53, 3:09 to 3:13, 3:39 to 4:27, 4:46 to 5:28, 5:51 to 6:31, 6:55 to 7:34",
