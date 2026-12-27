@@ -18,8 +18,8 @@ Do Objects before Motion. Puzzles can go at any time.
 | `advanced_stories_hub.html` | Course home. |
 | `objects_*.html`, `motion_*.html`, `puzzles_*.html` | One page for each story: what to teach first, the story, the new ideas, the program, and changes to try. |
 | `make_your_own.html` | A page where students plan, build, test and explain a program of their own. |
-| `stories/` | The stories that stop at each question and wait for an answer. The mini lessons open from their own link on the story's page. They have no sound. |
-| `videos/` | The same stories as videos, with a voice that reads the words. The mini lessons are not in them. |
+| `stories/` | The mini lessons. They open from their own link on the story's page, stop at each question and wait for an answer. They have no sound. |
+| `videos/` | The stories, with a voice that reads the words. The mini lessons are not in them. |
 | `programs/` | Each finished program, the program after each step, and a starter file with blanks to fill in during the video. `broken.py` is the program with one mistake to find. `cipher/crack.py` is a program that breaks the secret code. `own/` has the starter file for students' own programs. |
 | `build/` | What writes the pages. |
 
