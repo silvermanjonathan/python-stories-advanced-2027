@@ -1,6 +1,7 @@
 """The advanced course: three paths. Every word on its pages is here."""
 import beginner
 PIN = next(s for s in beginner.GROUPS[0]["stories"] if s["id"] == "pinball")
+PET = next(s for s in beginner.GROUPS[0]["stories"] if s["id"] == "pet")
 CODE = next(s for s in beginner.GROUPS[0]["stories"] if s["id"] == "cipher")
 LIMITS = dict(
     say=["At the end of the story, the thief is stuck. That is true for a thief who tries 25 slides. But a computer can try every keyword.",
@@ -22,10 +23,7 @@ COURSE = dict(
 )
 GROUPS = [
     dict(key="objects", name="Objects", why="Start here. These stories teach classes, and they explain the dot in names like <code>player.x</code>.", stories=[
-        dict(id="pet", page="pet", name="Pet", title="Two virtual pets, out of one number", mins=17, student=1,
-             story="One number says how hungry a pet is. A second pet needs its own number, and a class gives each pet its own.",
-             ideas=["A <code>class</code> describes what every pet has and what it can do.", "<code>__init__</code> runs once for each new pet and sets its first values.", "<code>self</code> is the one pet the method is working on.", "<code>print</code> shows a value on the screen. <code>return</code> sends it back to the program."],
-             before=""),
+        dict(PET, before="This is the same story as step 12 of the beginner course. It is review for students who took that course, and a short first look at classes for everyone else."),
         dict(id="forest", page="forest", name="Forest", title="A forest, out of one brown rectangle", mins=16, student=1,
              story="A brown rectangle becomes a tree, and one class makes a whole forest.",
              ideas=["A list can hold objects.", "One loop can call the same method on every object in the list.", "Each tree keeps its own place and size."], before=""),
