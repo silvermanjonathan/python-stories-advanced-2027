@@ -8,14 +8,14 @@
 #   TAKE OUT: delete the lines.
 # Run the program after every step. The times show where each step is in the video.
 #
-# START   0:00 to 0:48  Move a player with the arrow keys.
-# STEP 1  1:00 to 1:39  Pull the player down with gravity.
-# STEP 2  1:56 to 2:43  Put down some ground and stop the player on it.
-# STEP 3  3:00 to 3:04  Jump with the up arrow key.
-# STEP 4  3:30 to 4:13  Jump only when the player is standing on something.
-# STEP 5  4:32 to 5:08  Use a list of platforms. The ground is the first one.
-# STEP 6  5:31 to 6:10  Land only when the player comes from above.
-# STEP 7  6:33 to 7:10  Add a gold coin that moves each time you get it.
+# START   0:00 to 0:52  Move a player with the arrow keys.
+# STEP 1  1:05 to 1:44  Pull the player down with gravity.
+# STEP 2  2:02 to 2:53  Put down some ground and stop the player on it.
+# STEP 3  3:09 to 3:13  Jump with the up arrow key.
+# STEP 4  3:39 to 4:27  Jump only when the player is standing on something.
+# STEP 5  4:46 to 5:28  Use a list of platforms. The ground is the first one.
+# STEP 6  5:51 to 6:31  Land only when the player comes from above.
+# STEP 7  6:55 to 7:34  Add a gold coin that moves each time you get it.
 
 # STEP 7: PUT IN this line.
 # import random
