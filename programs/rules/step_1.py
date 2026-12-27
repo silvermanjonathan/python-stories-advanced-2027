@@ -1,11 +1,14 @@
-MOVES = ["rock", "paper", "scissors"]
-BEATS = {"rock": "scissors", "paper": "rock", "scissors": "paper"}
+MOVES = ["rock", "paper", "scissors", "lizard"]
 
 
 def winner(move1, move2):
     if move1 == move2:
         return "tie"
-    elif BEATS[move1] == move2:
+    elif move1 == "rock" and move2 == "scissors":
+        return "player 1"
+    elif move1 == "paper" and move2 == "rock":
+        return "player 1"
+    elif move1 == "scissors" and move2 == "paper":
         return "player 1"
     else:
         return "player 2"

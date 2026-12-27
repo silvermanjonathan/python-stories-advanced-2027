@@ -17,16 +17,6 @@ def winner(move1, move2):
         return "player 2"
 
 
-def check():
-    mistakes = 0
-    for move1 in MOVES:
-        for move2 in MOVES:
-            one = winner(move1, move2)
-            two = winner(move2, move1)
-            if move1 != move2 and one == two:
-                print(f"{move1} against {move2}: {one}, but swapped: {two}")
-                mistakes = mistakes + 1
-    return mistakes
-
-
-print(f"mistakes: {check()}")
+print(f"rock against lizard: {winner('rock', 'lizard')}")
+print(f"lizard against rock: {winner('lizard', 'rock')}")
+print(f"paper against spock: {winner('paper', 'spock')}")

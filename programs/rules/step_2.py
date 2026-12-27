@@ -1,22 +1,16 @@
-MOVES = ["rock", "paper", "scissors", "lizard", "spock"]
-BEATS = {
-    "rock": ["scissors", "lizard"],
-    "paper": ["rock", "spock"],
-    "scissors": ["paper", "lizard"],
-    "lizard": ["paper", "spock"],
-    "spock": ["rock", "scisors"],
-}
+MOVES = ["rock", "paper", "scissors"]
+BEATS = {"rock": "scissors", "paper": "rock", "scissors": "paper"}
 
 
 def winner(move1, move2):
     if move1 == move2:
         return "tie"
-    elif move2 in BEATS[move1]:
+    elif BEATS[move1] == move2:
         return "player 1"
     else:
         return "player 2"
 
 
-print(f"rock against lizard: {winner('rock', 'lizard')}")
-print(f"lizard against rock: {winner('lizard', 'rock')}")
-print(f"paper against spock: {winner('paper', 'spock')}")
+for move1 in MOVES:
+    for move2 in MOVES:
+        print(f"{move1} against {move2}: {winner(move1, move2)}")
